@@ -1,25 +1,15 @@
-TO DO 
+# Dnevnik sastajanja
 
-#Dnevnik sastajanja
-_**Kontinuirano osvježavanje**_
-
-U ovom dijelu potrebno je redovito osvježavati dnevnik sastajanja/tjedni izvještaj aktivnosti prema predlošku.
-Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduženja s tjednih sastanaka.
 1. sastanak
-* Datum: u ovom formatu: 15. listopada 2021.
-* Prisustvovali: I.Prezime, I.Prezime
+* Datum: 8. listopada 2025.
+* Prisustvovali: M. A. Dürrigl, N. Kramarić, P. Jureković, L. Lučin, L. Miliša
 * Teme sastanka:
-> * opis prve teme npr.
->> * LOŠE dogovor načina komunikacije 
->> * BOLJE uspostavljena Discord grupa svih članova  i demonstratora
-> * opis druge teme
-> * poveznica na issue (kratki link npr. #22 vidi [link](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/autolinked-references-and-urls)
-2. sastanak
-* Datum: u ovom formatu: 15. listopada 2021.
-* Prisustvovali: I.Prezime, I.Prezime
-* Teme sastanka:
-> * opis prve teme
-> * opis druge teme
+> * Upoznavanje članova
+> * Diskusija o projektu
+>> * zahtjevi, očekivanja i rokovi
+>> * tehnologije i alati
+>> * potencijalna podjela uloga u skladu s interesima članova
+> * Odabran voditelj tima (Laura Lučin)
 
 # Plan rada
 > Tablični/Gantt/Kanban prikaz 
