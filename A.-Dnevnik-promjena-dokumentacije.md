@@ -1,8 +1,8 @@
 | Rev. | Opis promjene/dodatka | Autori  | Datum      |
 | ---- |:--------------------- |:------- |:---------- |
 |  0.1 | Napravljen predložak  |Ime člana| 30.10.2023 |
-|  0.2 |                       |         |            |
-|      |                       |         |            |
+|  0.2 | Kloniran predložak, dodana wiki | Laura Lučin | 10.10.2025. |
+|  0.3 | Ažuriran opis projektnog zadatka i dnevnik sastajanja | Laura Lučin | 16.10.2025. |
 
 
 * ovo treba biti vidljivo u samoj dinamici promjena repozitorija
