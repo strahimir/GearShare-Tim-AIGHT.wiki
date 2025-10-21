@@ -12,11 +12,11 @@
 # GearShare
 
 ##### Tim: <TG02.4>
-Matija Antun Dürrigl - Backend
-Potjeh Jureković - Backend
-Nikola Kramarić - Backend
-Lucija Lučin - Frontend / Voditeljica
-Lani Miliša - Frontend
+* Matija Antun Dürrigl - Backend
+* Potjeh Jureković - Backend
+* Nikola Kramarić - Backend
+* Lucija Lučin - Frontend / Voditeljica
+* Lani Miliša - Frontend
 
 
 
