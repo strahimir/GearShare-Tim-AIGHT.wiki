@@ -12,7 +12,15 @@
 # GearShare
 
 ##### Tim: <TG02.4>
-##### Ime tima [TBA]
+Matija Antun Dürrigl - Backend
+Potjeh Jureković - Backend
+Nikola Kramarić - Backend
+Lucija Lučin - Frontend / Voditeljica
+Lani Miliša - Frontend
+
+
+
+##### Ime tima: Aight
 
 ##### Nastavnik: Vlado Sruk
 
