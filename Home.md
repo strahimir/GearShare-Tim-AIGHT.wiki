@@ -15,7 +15,7 @@
 * Matija Antun Dürrigl - Backend
 * Potjeh Jureković - Backend
 * Nikola Kramarić - Backend
-* Lucija Lučin - Frontend / Voditeljica
+* Laura Lučin - Frontend / Voditeljica
 * Lani Miliša - Frontend
 
 
