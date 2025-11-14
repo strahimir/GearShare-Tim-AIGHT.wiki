@@ -3,6 +3,7 @@
 |  0.1 | Napravljen predložak  |Ime člana| 30.10.2023 |
 |  0.2 | Kloniran predložak, dodana wiki | Laura Lučin | 10.10.2025. |
 |  0.3 | Ažuriran opis projektnog zadatka i dnevnik sastajanja | Laura Lučin | 16.10.2025. |
+|  0.4 | Ispunjen dio Analiza zahtjeva | Lani Miliša | 18.10.2025. |
 |  0.x | Dodane tablice, opis i dijagrami baze podataka u poglavlje 4. Arhitektura i dizajn sustava | Matija Antun Dürrigl | 11.11.2025. |
 
 
