@@ -11,13 +11,68 @@
 >> * potencijalna podjela uloga u skladu s interesima članova
 > * Odabran voditelj tima (Laura Lučin)
 
-# Plan rada
-> Tablični/Gantt/Kanban prikaz 
-> * Prikaz vremenskog plana rada ključnih aktivnosti (tjedna granulacija)
-> * Uključuje akronime angažiranih članova tima
-> TODO: primjer
+2. sastanak
+* Datum: 15. listopada 2025.
+* Prisustvovali: P. Jureković, L. Lučin, L. Miliša
+* Teme sastanka:
+> * podjela uloga za dokumentaciju
+> * dogovaranje izgleda stranice
 
+3. sastanak
+* Datum: 22. listopada 2025.
+* Prisustvovali: M. A. Dürrigl, N. Kramarić, P. Jureković, L. Lučin, L. Miliša
+* Teme sastanka:
+> * prezentiranje napretka asistentici
+> * popravak funkcijskih i nefunkcijskih zahtjeva
+> * dogovaranje oko izmjena baze podataka
+
+4. sastanak
+* Datum: 26. listopada 2025.
+* Prisustvovali: M. A. Dürrigl, N. Kramarić, P. Jureković, L. Lučin, L. Miliša
+* Teme sastanka:
+> * podjela uloga za dokumentaciju
+> * detaljnija rasprava o funkcionalnostima stranice
+
+5. sastanak
+* Datum: 30. listopada 2025.
+* Prisustvovali: M. A. Dürrigl, N. Kramarić, P. Jureković, L. Lučin, L. Miliša
+* Teme sastanka:
+> * podjela uloga za dokumentaciju
+> * rasprava o funkcionalnosti "dodavanje oglasa"
+
+6. sastanak
+* Datum: 5. studenog 2025.
+* Prisustvovali: P. Jureković, L. Lučin
+* Teme sastanka:
+> * podjela uloga za dokumentaciju 
+> * organizacija tima do kraja ciklusa
+
+7. sastanak
+* Datum: 11. studenog 2025.
+* Prisustvovali: M. A. Dürrigl, L. Miliša
+* Teme sastanka:
+> * završavanje dokumentacije 
+> * dogovaranje načina objavljivanja stranice
+
+
+# Plan rada
 # Tablica aktivnosti
+
+| Aktivnost                 | M. A. Dürrigl | N. Kramarić | P. Jureković | L. Lučin | L. Miliša |
+|----------------------------|-----------------|------------|----------------|----------------|--------------|
+| Upravljanje projektom      | S             | S        | S            | V            | S          | 
+| Opis projektnog zadatka    | -               | -          | -              | V              | S            | 
+| Analiza zahtjeva      | -               | -          | -              | -              | V            | 
+| Opis pojedinih obrazaca    | -               | -          | V              | -              | -            |
+| Dijagram obrazaca          | -               | S          | V              | -              | -            | 
+| Sekvencijski dijagrami     | K               | -          | V              | -              | -            | 
+| Opis ostalih zahtjeva      | -               | -          | V              | K              | K            | 
+| Arhitektura i dizajn sustava | -             | -          | S              | K              | S            | 
+| Baza podataka              | V               | K          | K              | S              | K            |
+| Dijagram razreda           | -               | -          | V              | -              | -            |
+
+Legenda: S - sudjelovao, V - vodio, K - konzultirao se, (-) - nije uključen
+
 
 _**Kontinuirano osvježavanje**_
 
