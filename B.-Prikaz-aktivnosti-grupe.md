@@ -69,23 +69,29 @@
 > * dodavanje funkcionalnosti na profilima
 
 10. sastanak
-* Datum: 11. studenog 2025.
+* Datum: 4. siječnja 2026.
 * Prisustvovali: P. Jureković, L. Lučin
 * Teme sastanka:
 > *  implementiranje funkcionalnosti plaćanja
 > * dogovor o načinu rada
 
 11. sastanak
-* Datum: 11. studenog 2025.
+* Datum: 5. siječnja 2026.
 * Prisustvovali: L. Miliša, L.Lučin
 * Teme sastanka:
 > * završavanje dokumentacije 
 >> * dijagrami u 4. i 5. poglavlju
 
+12. sastanak
+* Datum: 14. siječnja 2026.
+* Prisustvovali: L. Miliša, L.Lučin, P. Jureković, M. A. Dürrigl
+* Teme sastanka:
+> * konzultacije s asistenticom o nastavku rada
+
 # Plan rada
 # Tablica aktivnosti
 
-| Aktivnost                 | M. A. Dürrigl - 65 sati | N. Kramarić -10 sati | P. Jureković -60 sati| L. Lučin - 110 sati| L. Miliša - 70 sati|
+| Aktivnost                 | M. A. Dürrigl - 65 sati | N. Kramarić -10 sati | P. Jureković -60 sati| L. Lučin - 120 sati| L. Miliša - 70 sati|
 |----------------------------|-----------------|------------|----------------|----------------|--------------|
 | Upravljanje projektom      | S             | S        | S            | V            | S          | 
 | Opis projektnog zadatka    | -               | -          | -              | V              | S            | 
@@ -103,9 +109,9 @@
 | Korištene tehnologije i alati          | -               | -        | V            | -             | -            |
 | Ispitivanje programskog rješenja          | K               | -          | -              | V              | K            |
 | Dijagram razmještaja         | K               | -          | -              | -              | V            |
-| Upute za puštanje u pogon         | -               | -          | V              | -              | -            |
+| Upute za puštanje u pogon         | S               | -          | S              | -              | -            |
 | Dnevnik sastajanja         | -               | -          | -              | -              | V            |
-| Zaključak i budući rad          | -               | -          | V              | -              | -            |
+| Zaključak i budući rad          | -               | -          | K              | -              | V            |
 | Popis literature          | -               | -          | -              | -              | V            |
 | Izrada početne stranice          | K               | -          | -              | V              | S            |
 | Izrada baze podataka         | V               | -          | -              | S              | -            |
