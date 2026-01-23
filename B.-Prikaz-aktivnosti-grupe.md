@@ -54,11 +54,38 @@
 > * završavanje dokumentacije 
 > * dogovaranje načina objavljivanja stranice
 
+8. sastanak
+* Datum: 15. prosinca 2025.
+* Prisustvovali: M. A. Dürrigl, L. Miliša, L. Lučin
+* Teme sastanka:
+> * raspoređivanje zadataka do praznika
+> * plan rada i popunjavanje zaostataka
+
+9. sastanak
+* Datum: 27. prosinca 2025.
+* Prisustvovali: L. Lučin, L. Miliša
+* Teme sastanka:
+> * izgled stranice na frontendu 
+> * dodavanje funkcionalnosti na profilima
+
+10. sastanak
+* Datum: 11. studenog 2025.
+* Prisustvovali: P. Jureković, L. Lučin
+* Teme sastanka:
+> *  implementiranje funkcionalnosti plaćanja
+> * dogovor o načinu rada
+
+11. sastanak
+* Datum: 11. studenog 2025.
+* Prisustvovali: L. Miliša, L.Lučin
+* Teme sastanka:
+> * završavanje dokumentacije 
+>> * dijagrami u 4. i 5. poglavlju
 
 # Plan rada
 # Tablica aktivnosti
 
-| Aktivnost                 | M. A. Dürrigl | N. Kramarić | P. Jureković | L. Lučin | L. Miliša |
+| Aktivnost                 | M. A. Dürrigl - 65 sati | N. Kramarić -10 sati | P. Jureković -60 sati| L. Lučin - 110 sati| L. Miliša - 70 sati|
 |----------------------------|-----------------|------------|----------------|----------------|--------------|
 | Upravljanje projektom      | S             | S        | S            | V            | S          | 
 | Opis projektnog zadatka    | -               | -          | -              | V              | S            | 
@@ -70,41 +97,24 @@
 | Arhitektura i dizajn sustava | -             | -          | S              | K              | S            | 
 | Baza podataka              | V               | K          | K              | S              | K            |
 | Dijagram razreda           | -               | -          | V              | -              | -            |
+| Dijagram stanja            | -               | -          | V              | -              | -            |
+| Dijagram aktivnosti           | -               | -          | -            | -              | V           |
+| Dijagram komponenti          | -               | -          | V              | -              | -            |
+| Korištene tehnologije i alati          | -               | -        | V            | -             | -            |
+| Ispitivanje programskog rješenja          | K               | -          | -              | V              | K            |
+| Dijagram razmještaja         | K               | -          | -              | -              | V            |
+| Upute za puštanje u pogon         | -               | -          | V              | -              | -            |
+| Dnevnik sastajanja         | -               | -          | -              | -              | V            |
+| Zaključak i budući rad          | -               | -          | V              | -              | -            |
+| Popis literature          | -               | -          | -              | -              | V            |
+| Izrada početne stranice          | K               | -          | -              | V              | S            |
+| Izrada baze podataka         | V               | -          | -              | S              | -            |
+| Spajanje s bazom podataka          | V               | -          | -              | S              | -            |
+| Izrada prezentacije          | -               | -          | V              | -              | -            |
 
 Legenda: S - sudjelovao, V - vodio, K - konzultirao se, (-) - nije uključen
 
 
-_**Kontinuirano osvježavanje**_
-
-Napomena: Doprinose u aktivnostima treba navesti u satima po članovima grupe po
-aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu komponentu, možete oblikovati tablicu ili ispisati za svaku osobu.
-
-* Upravljanje projektom
-* Opis projektnog zadatka
-* Funkcionalni zahtjevi
-* Opis pojedinih obrazaca
-* Dijagram obrazaca
-* Sekvencijski dijagrami
-* Opis ostalih zahtjeva
-* Arhitektura i dizajn sustava
-* Baza podataka
-* Dijagram razreda
-* Dijagram stanja
-* Dijagram aktivnosti
-* Dijagram komponenti
-* Korištene tehnologije i alati
-* Ispitivanje programskog rješenja
-* Dijagram razmještaja
-* Upute za puštanje u pogon
-* Dnevnik sastajanja
-* Zaključak i budući rad
-* Popis literature
-* Dodatne stavke kako ste podijelili
-* izradu aplikacije
-* npr. izrada početne stranice
-* izrada baze podataka
-* spajanje s bazom podataka
-* izrada prezentacije
 
 
 # Dijagram pregleda promjena 
