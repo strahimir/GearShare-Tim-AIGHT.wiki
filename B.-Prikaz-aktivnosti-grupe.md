@@ -131,9 +131,7 @@ za vlastiti projekt se mogu preuzeti s github.com stranice, u izborniku Reposito
 na stavku Contributors.
 
 # Kjučni izazovi i rješenja
+Tijekom razvoja tim se suočio s tehničkim izazovima poput implementacije različitih stanja oglasa (Objavljen, Uređen, Izbrisan, Pregledan), autentifikacije korisnika pomoću vanjskih servisa ili povezivanje vanjskog servisa za implementaciju mapi. Organizacija i komunikacija među članovima je igrala značajnu ulogu u uspješnosti implementacije funkcionalnosti.
 
-* Zaključno
-* Opis izazova: Glavni izazovi tijekom projekta (npr. kašnjenje u razvoju, tehnički problemi).
-* Rješenja: Način na koji su izazovi riješeni, kao i naučene lekcije koje su doprinijele napretku tima.
 
 
