@@ -9,7 +9,7 @@
 |  0.7 | Popravljena funkcionalnost objavljivanja oglasa | Laura Lučin | 20.12.2025. |
 |  0.8 | Dodana funkcionalnost mape | Laura Lučin | 6.1.2026. |
 |  0.9 | Dodani dijagrami aktivnosti i razmještaja na Wiki | Lani Miliša | 15.1.2025. |
-|  0.10 | Deployanje stranice | Matija Antun Dürrigl | 23.1.2026. |
+|  0.10 | Deployment stranice | Matija Antun Dürrigl | 23.1.2026. |
 
 
 
